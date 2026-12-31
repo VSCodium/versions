@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/VSCodium/vscodium-insiders/releases/download/1.143.17220-insider/VSCodiumSetup-arm64-1.143.17220-insider.exe",
-  "name": "1.143.17220-insider",
-  "version": "f977ecb3176ea772737e8382054e69304590d089",
-  "productVersion": "1.143.17220.0-insider",
-  "hash": "ba93e7918f79cac2f66d6e4818e2f58d52951418",
-  "timestamp": "1793138527754",
-  "sha256hash": "f7c24df78cea79bf23e9b903b379711e81d7e4db6d5ba48cf66f558cbac2ee62"
+  "url": "https://github.com/VSCodium/vscodium-insiders/releases/download/1.143.18775-insider/VSCodiumSetup-arm64-1.143.18775-insider.exe",
+  "name": "1.143.18775-insider",
+  "version": "f91ec96e5fab26b15a0df0813b852e816aeb0296",
+  "productVersion": "1.143.18775.0-insider",
+  "hash": "4888f9b56aaa496b2fd8126952a2047a6dfdf874",
+  "timestamp": "1798734528805",
+  "sha256hash": "fe40380143a39f333823190c65d397fcd78cfb9e8d96ea0c0877fd6507a77926"
 }
