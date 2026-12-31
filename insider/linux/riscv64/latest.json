@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/VSCodium/vscodium-insiders/releases/download/1.143.17220-insider/VSCodium-linux-riscv64-1.143.17220-insider.tar.gz",
-  "name": "1.143.17220-insider",
-  "version": "f977ecb3176ea772737e8382054e69304590d089",
-  "productVersion": "1.143.17220.0-insider",
-  "hash": "8bce2472def0b9604eb5d683a3d3263d854477ab",
-  "timestamp": "1793137384062",
-  "sha256hash": "269a3dc5472d2113edba5c2e8ffa1a05f8199a82c78270403f12866a5965ab68"
+  "url": "https://github.com/VSCodium/vscodium-insiders/releases/download/1.143.18775-insider/VSCodium-linux-riscv64-1.143.18775-insider.tar.gz",
+  "name": "1.143.18775-insider",
+  "version": "f91ec96e5fab26b15a0df0813b852e816aeb0296",
+  "productVersion": "1.143.18775.0-insider",
+  "hash": "4c80b13a6b98e012906a426eae9aefa2088d40a1",
+  "timestamp": "1798733066831",
+  "sha256hash": "abb43e922c650bfe82814241759be7c9f38565167a554c7418b230139c1f65e1"
 }
