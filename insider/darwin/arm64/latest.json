@@ -1,9 +1,9 @@
 {
-  "url": "https://github.com/VSCodium/vscodium-insiders/releases/download/1.143.17220-insider/VSCodium-darwin-arm64-1.143.17220-insider.zip",
-  "name": "1.143.17220-insider",
-  "version": "f977ecb3176ea772737e8382054e69304590d089",
-  "productVersion": "1.143.17220.0-insider",
-  "hash": "f37a4cced28ee48bb7d52b31fcf43da3a326d87c",
-  "timestamp": "1793138350357",
-  "sha256hash": "a755de3306318e530250535564470f7e264797c606fb7895a35311dcad4cbeba"
+  "url": "https://github.com/VSCodium/vscodium-insiders/releases/download/1.143.18775-insider/VSCodium-darwin-arm64-1.143.18775-insider.zip",
+  "name": "1.143.18775-insider",
+  "version": "f91ec96e5fab26b15a0df0813b852e816aeb0296",
+  "productVersion": "1.143.18775.0-insider",
+  "hash": "7614aaa228fdca27ce8bd20fbdd3effcbfbaa56b",
+  "timestamp": "1798733469201",
+  "sha256hash": "90e4d1779a3bd65018cf19e7e966699da66c0abd4edd712fa781fbe25d0ca585"
 }
